@@ -1,0 +1,146 @@
+{
+  "author_001_1_Верзаков": {
+    "file": "data/results/features/author_001_1_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:24:54.779528"
+  },
+  "author_001_2_Верзаков": {
+    "file": "data/results/features/author_001_2_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:25:02.603683"
+  },
+  "author_001_3_Верзаков": {
+    "file": "data/results/features/author_001_3_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:25:08.454404"
+  },
+  "author_001_4_Верзаков": {
+    "file": "data/results/features/author_001_4_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:25:14.788857"
+  },
+  "author_001_5_Верзаков": {
+    "file": "data/results/features/author_001_5_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:25:22.472888"
+  },
+  "author_001_6_Верзаков": {
+    "file": "data/results/features/author_001_6_Верзаков.pkl",
+    "timestamp": "2026-01-06T20:25:28.624893"
+  },
+  "author_002_1_Водякова": {
+    "file": "data/results/features/author_002_1_Водякова.pkl",
+    "timestamp": "2026-01-06T20:25:35.812949"
+  },
+  "author_002_2_Водякова": {
+    "file": "data/results/features/author_002_2_Водякова.pkl",
+    "timestamp": "2026-01-06T20:25:42.237833"
+  },
+  "author_002_3_Водякова": {
+    "file": "data/results/features/author_002_3_Водякова.pkl",
+    "timestamp": "2026-01-06T20:25:47.754667"
+  },
+  "author_002_4_Водякова": {
+    "file": "data/results/features/author_002_4_Водякова.pkl",
+    "timestamp": "2026-01-06T20:25:54.440584"
+  },
+  "author_002_5_Водякова": {
+    "file": "data/results/features/author_002_5_Водякова.pkl",
+    "timestamp": "2026-01-06T20:25:59.872587"
+  },
+  "author_002_6_Водякова": {
+    "file": "data/results/features/author_002_6_Водякова.pkl",
+    "timestamp": "2026-01-06T20:26:06.222761"
+  },
+  "author_003_1_Гониченко": {
+    "file": "data/results/features/author_003_1_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:09.730414"
+  },
+  "author_003_2_Гониченко": {
+    "file": "data/results/features/author_003_2_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:14.269616"
+  },
+  "author_003_3_Гониченко": {
+    "file": "data/results/features/author_003_3_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:17.498902"
+  },
+  "author_003_4_Гониченко": {
+    "file": "data/results/features/author_003_4_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:21.259405"
+  },
+  "author_003_5_Гониченко": {
+    "file": "data/results/features/author_003_5_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:25.747804"
+  },
+  "author_003_6_Гониченко": {
+    "file": "data/results/features/author_003_6_Гониченко.pkl",
+    "timestamp": "2026-01-06T20:26:29.710524"
+  },
+  "author_004_1_Крицин": {
+    "file": "data/results/features/author_004_1_Крицин.pkl",
+    "timestamp": "2026-01-06T20:26:40.337805"
+  },
+  "author_004_2_Крицин": {
+    "file": "data/results/features/author_004_2_Крицин.pkl",
+    "timestamp": "2026-01-06T20:26:45.879304"
+  },
+  "author_004_3_Крицин": {
+    "file": "data/results/features/author_004_3_Крицин.pkl",
+    "timestamp": "2026-01-06T20:26:50.911709"
+  },
+  "author_004_4_Крицин": {
+    "file": "data/results/features/author_004_4_Крицин.pkl",
+    "timestamp": "2026-01-06T20:26:57.046240"
+  },
+  "author_004_5_Крицин": {
+    "file": "data/results/features/author_004_5_Крицин.pkl",
+    "timestamp": "2026-01-06T20:27:01.749225"
+  },
+  "author_004_6_Крицин": {
+    "file": "data/results/features/author_004_6_Крицин.pkl",
+    "timestamp": "2026-01-06T20:27:07.238449"
+  },
+  "author_005_1_Куровский": {
+    "file": "data/results/features/author_005_1_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:12.742711"
+  },
+  "author_005_2_Куровский": {
+    "file": "data/results/features/author_005_2_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:18.638419"
+  },
+  "author_005_3_Куровский": {
+    "file": "data/results/features/author_005_3_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:24.443753"
+  },
+  "author_005_4_Куровский": {
+    "file": "data/results/features/author_005_4_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:29.122885"
+  },
+  "author_005_5_Куровский": {
+    "file": "data/results/features/author_005_5_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:40.503236"
+  },
+  "author_005_6_Куровский": {
+    "file": "data/results/features/author_005_6_Куровский.pkl",
+    "timestamp": "2026-01-06T20:27:46.487421"
+  },
+  "author_006_1_Коваленко": {
+    "file": "data/results/features/author_006_1_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:27:52.684668"
+  },
+  "author_006_2_Коваленко": {
+    "file": "data/results/features/author_006_2_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:27:57.810174"
+  },
+  "author_006_3_Коваленко": {
+    "file": "data/results/features/author_006_3_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:28:02.850750"
+  },
+  "author_006_4_Коваленко": {
+    "file": "data/results/features/author_006_4_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:28:07.800788"
+  },
+  "author_006_5_Коваленко": {
+    "file": "data/results/features/author_006_5_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:28:12.153884"
+  },
+  "author_006_6_Коваленко": {
+    "file": "data/results/features/author_006_6_Коваленко.pkl",
+    "timestamp": "2026-01-06T20:28:17.373267"
+  }
+}
